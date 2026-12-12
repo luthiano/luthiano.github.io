@@ -7,7 +7,6 @@ Vitrine pessoal de projetos open-source e utilitários baseados em dados públic
 - `index.html` e `styles.css`: página inicial estática, responsiva e sem dependências externas.
 - `assets/favicon.svg`: marca vetorial da vitrine.
 - `assets/coruja-legislacao-tre-ce.svg`: ícone da extensão **Legislação Compilada do TRE-CE**.
-- `organograma_tre_ce.v3.html`: visualização interativa do organograma da Resolução TRE-CE nº 1.083/2025 (preservada no repositório).
 - `CNAME`: mapeamento do domínio personalizado `luthiano.com` (preservado no repositório).
 
 ## Projeto em destaque
