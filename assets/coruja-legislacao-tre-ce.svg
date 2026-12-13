@@ -3,12 +3,31 @@
     <!-- Recortes negativos limpos para olhos, bico, garras e páginas do livro (fundo 100% transparente) -->
     <mask id="owl-mask">
       <rect width="128" height="128" fill="white" />
-      <!-- Olhos vazados (anéis negativos) -->
-      <circle cx="53.5" cy="36" r="8.2" fill="black" />
-      <circle cx="74.5" cy="36" r="8.2" fill="black" />
-      <!-- Pupilas sólidas de volta -->
-      <circle cx="53.5" cy="36" r="4.1" fill="white" />
-      <circle cx="74.5" cy="36" r="4.1" fill="white" />
+      <!-- Olhos vazados (elipses para permitir piscada orgânica via atributo ry) -->
+      <ellipse class="owl-eye-left" cx="53.5" cy="36" rx="8.2" ry="8.2" fill="black" />
+      <ellipse class="owl-eye-right" cx="74.5" cy="36" rx="8.2" ry="8.2" fill="black" />
+      <!-- Pupilas sólidas de volta (cx/cy manipulados suavemente em tempo real) -->
+      <circle class="owl-pupil-left" cx="53.5" cy="36" r="4.1" fill="white" />
+      <circle class="owl-pupil-right" cx="74.5" cy="36" r="4.1" fill="white" />
+      <!-- Pálpebras tranquilas no modo cochilo (invisíveis no estado estático/acordado) -->
+      <path
+        class="owl-sleep-lid owl-sleep-lid-left"
+        d="M46.4 36.2 Q53.5 41.4 60.6 36.2"
+        fill="none"
+        stroke="black"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        opacity="0"
+      />
+      <path
+        class="owl-sleep-lid owl-sleep-lid-right"
+        d="M67.4 36.2 Q74.5 41.4 81.6 36.2"
+        fill="none"
+        stroke="black"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        opacity="0"
+      />
       <!-- Bico vazado -->
       <path d="M64 49.5 L60.2 42.2 L67.8 42.2 Z" fill="black" />
       <!-- Recorte curvo elegante entre corpo e asas -->
@@ -61,14 +80,10 @@
     />
 
     <!-- Asa esquerda -->
-    <path
-      d="M44.5 50 C35 53 33 69 41.5 80 C48 75 51.5 64 49 54 Z"
-    />
+    <path d="M44.5 50 C35 53 33 69 41.5 80 C48 75 51.5 64 49 54 Z" />
 
     <!-- Asa direita -->
-    <path
-      d="M83.5 50 C93 53 95 69 86.5 80 C80 75 76.5 64 79 54 Z"
-    />
+    <path d="M83.5 50 C93 53 95 69 86.5 80 C80 75 76.5 64 79 54 Z" />
 
     <!-- Bloco do livro aberto -->
     <path
