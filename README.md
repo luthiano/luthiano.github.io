@@ -5,6 +5,8 @@ Vitrine pessoal de projetos open-source e utilitários baseados em dados públic
 ## Estrutura
 
 - `index.html` e `styles.css`: página inicial estática, responsiva e sem dependências externas.
+- `js/coruja-interativa.js`: animação em SVG puro da coruja (olhar acompanhando o cursor, piscadas e modo cochilo, com suporte a `prefers-reduced-motion`).
+- `js/playground-tre-ce.js`: simulador interativo 100% client-side da extensão **Legislação Compilada do TRE-CE**, com consulta ao vivo à API pública do TRE-CE e fallback offline.
 - `assets/favicon.svg`: marca vetorial da vitrine.
 - `assets/coruja-legislacao-tre-ce.svg`: ícone da extensão **Legislação Compilada do TRE-CE**.
 - `CNAME`: mapeamento do domínio personalizado `luthiano.com` (preservado no repositório).
@@ -15,7 +17,7 @@ Vitrine pessoal de projetos open-source e utilitários baseados em dados públic
 
 ## Atualização após aprovação na Chrome Web Store
 
-Quando a extensão for publicada na Chrome Web Store, substitua o badge `Chrome Web Store (em análise)` em `index.html` (seção `#destaque`, bloco `.store-actions`) pelo link direto da página da loja.
+Quando a extensão for publicada na Chrome Web Store, substitua o badge `Chrome Web Store (aguardando homologação)` em `index.html` (seção `#destaque`, bloco `.store-actions`) pelo link direto da página da loja.
 
 ## Aviso
 
