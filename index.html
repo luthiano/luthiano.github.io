@@ -114,8 +114,8 @@
           </h1>
           <p class="hero-lead">
             Espaço pessoal de <strong>Luthiano Vasconcelos</strong> dedicado a utilitários de
-            código aberto, automação e acesso a informações públicas, com foco em
-            simplicidade e utilidade cotidiana.
+            código aberto, automação e acesso a informações públicas, com foco em simplicidade e
+            utilidade cotidiana.
           </p>
           <div class="hero-actions">
             <a class="btn btn-teal" href="#destaque">Projeto em destaque</a>
@@ -137,22 +137,15 @@
             <span class="section-label">Projeto em destaque</span>
             <h2 id="titulo-destaque">Legislação Compilada do TRE-CE</h2>
             <p>
-              Extensão gratuita e de código aberto para Google Chrome (aguardando homologação) e Microsoft Edge que agiliza
-              a pesquisa e a inserção de links oficiais de normas do TRE-CE em editores web.
+              Extensão gratuita e de código aberto para Google Chrome <i>(aguardando homologação)</i> e
+              <a href="https://microsoftedge.microsoft.com/addons/detail/legisla%C3%A7%C3%A3o-compilada-do-t/ifnodcofkhncanfjpakdjijhpcacdifl" target="_blank" rel="noopener noreferrer">
+                Microsoft Edge</a> que agiliza a pesquisa e a inserção de links de normas do TRE-CE em editores web.
             </p>
           </div>
 
           <article class="featured-card">
             <div class="featured-body">
               <div class="project-header">
-                <div class="project-icon-box">
-                  <img
-                    src="assets/coruja-legislacao-tre-ce.svg"
-                    alt="Ícone da extensão Legislação Compilada do TRE-CE"
-                    width="40"
-                    height="40"
-                  />
-                </div>
                 <div>
                   <h3 class="project-title">Legislação Compilada do TRE-CE</h3>
                   <div class="badge-row">
@@ -165,8 +158,15 @@
 
               <p class="featured-desc">
                 Busque portarias, resoluções, provimentos e regulamentações do TRE-CE e insira
-                links da <a href="https://www.tre-ce.jus.br/legislacao/compilada" target="_blank" rel="noopener noreferrer">Legislação Compilada</a> com um clique, diretamente no cursor ou sobre o
-                texto selecionado.
+                links da
+                <a
+                  href="https://www.tre-ce.jus.br/legislacao/compilada"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Legislação Compilada
+                </a>
+                com um clique, diretamente no cursor ou sobre o texto selecionado.
               </p>
 
               <ul class="feature-list">
@@ -176,12 +176,13 @@
                 </li>
                 <li>
                   <strong>Integração com editores</strong>
-                  Botão próprio no editor do SEI v5, atalho <code>Alt+Shift+L</code>, SEI v4, Word
-                  Online e Google Docs.
+                  Botão próprio no editor do SEI, atalho <code>Alt+Shift+L</code>, Word
+                  Online, Google Docs e outros.
                 </li>
                 <li>
                   <strong>Padronização automática</strong>
-                  Ajusta a formatação das normas e reconhece Regimento Interno, Regulamento da Secretaria e Código de Ética.
+                  Ajusta a formatação das normas e reconhece Regimento Interno, Regulamento da
+                  Secretaria e Código de Ética.
                 </li>
                 <li>
                   <strong>Privacidade por padrão</strong>
@@ -195,9 +196,7 @@
                   href="https://microsoftedge.microsoft.com/addons/detail/legisla%C3%A7%C3%A3o-compilada-do-t/ifnodcofkhncanfjpakdjijhpcacdifl"
                   target="_blank"
                   rel="noopener noreferrer"
-                >
-                  Instalar no Microsoft Edge
-                </a>
+                >Instalar no Microsoft Edge</a>
                 <a
                   class="btn btn-primary"
                   href="https://github.com/luthiano/tre-ce-legislacao-compilada-linker"
@@ -209,7 +208,7 @@
                 <!-- Substituir pelo link publicado assim que a Chrome Web Store aprovar -->
                 <span class="btn btn-status" title="Submetida para revisão na Chrome Web Store">
                   <span class="status-dot" aria-hidden="true"></span>
-                  Chrome Web Store (aguadando homologação)
+                  Chrome Web Store <i>(aguardando homologação)</i>
                 </span>
               </div>
 
@@ -220,7 +219,7 @@
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Portal da Legislação Compilada do TRE-CE
+                  Legislação Compilada do TRE-CE
                 </a>
                 ·
                 <a
@@ -241,75 +240,546 @@
               </div>
             </div>
 
-            <div class="featured-visual" aria-label="Prévia ilustrativa da janela da extensão">
-              <div class="mini-window">
-                <div class="mini-header">
-                  <div class="mini-brand">
-                    <img
-                      src="assets/coruja-legislacao-tre-ce.svg"
-                      alt=""
-                      width="22"
-                      height="22"
+            <!-- Palco da Coruja Interativa em SVG vetorial puro (#009aab) -->
+            <aside class="owl-stage" aria-label="Mascote interativo da extensão em SVG">
+              <div class="owl-medallion">
+                <svg
+                  class="interactive-owl interactive-owl-hero"
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 128 128"
+                  width="136"
+                  height="136"
+                  role="img"
+                  aria-label="Coruja interativa da extensão Legislação Compilada do TRE-CE"
+                >
+                  <defs>
+                    <mask id="owl-mask-hero">
+                      <rect width="128" height="128" fill="white" />
+                      <!-- Olhos vazados (elipses para piscada orgânica via ry) -->
+                      <ellipse class="owl-eye-left" cx="53.5" cy="36" rx="8.2" ry="8.2" fill="black" />
+                      <ellipse class="owl-eye-right" cx="74.5" cy="36" rx="8.2" ry="8.2" fill="black" />
+                      <!-- Pupilas sólidas (cx/cy acompanham suavemente o cursor) -->
+                      <circle class="owl-pupil-left" cx="53.5" cy="36" r="4.1" fill="white" />
+                      <circle class="owl-pupil-right" cx="74.5" cy="36" r="4.1" fill="white" />
+                      <!-- Pálpebras tranquilas no modo cochilo -->
+                      <path
+                        class="owl-sleep-lid owl-sleep-lid-left"
+                        d="M46.4 36.2 Q53.5 41.4 60.6 36.2"
+                        fill="none"
+                        stroke="black"
+                        stroke-width="2.5"
+                        stroke-linecap="round"
+                        opacity="0"
+                      />
+                      <path
+                        class="owl-sleep-lid owl-sleep-lid-right"
+                        d="M67.4 36.2 Q74.5 41.4 81.6 36.2"
+                        fill="none"
+                        stroke="black"
+                        stroke-width="2.5"
+                        stroke-linecap="round"
+                        opacity="0"
+                      />
+                      <!-- Bico vazado -->
+                      <path d="M64 49.5 L60.2 42.2 L67.8 42.2 Z" fill="black" />
+                      <!-- Recorte curvo entre corpo e asas -->
+                      <path
+                        d="M44 49 C52 53 53 67 45 77"
+                        fill="none"
+                        stroke="black"
+                        stroke-width="3.6"
+                        stroke-linecap="round"
+                      />
+                      <path
+                        d="M84 49 C76 53 75 67 83 77"
+                        fill="none"
+                        stroke="black"
+                        stroke-width="3.6"
+                        stroke-linecap="round"
+                      />
+                      <!-- Garras sobre o livro -->
+                      <path
+                        d="M49 82.5 L51 77.5 L53.5 83 L56 78 L58.5 84 M79 82.5 L77 77.5 L74.5 83 L72 78 L69.5 84"
+                        fill="none"
+                        stroke="black"
+                        stroke-width="3"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <!-- Vincos e páginas do livro -->
+                      <path d="M64 85 L64 103" stroke="black" stroke-width="3.2" stroke-linecap="round" />
+                      <path
+                        d="M21 97.5 C36 96 49 97 62 103.5 M107 97.5 C92 96 79 97 66 103.5"
+                        fill="none"
+                        stroke="black"
+                        stroke-width="3.4"
+                        stroke-linecap="round"
+                      />
+                      <path
+                        d="M18 103.5 C34 102 48 103 62 108.5 M110 103.5 C94 102 80 103 66 108.5"
+                        fill="none"
+                        stroke="black"
+                        stroke-width="3.2"
+                        stroke-linecap="round"
+                      />
+                    </mask>
+                  </defs>
+
+                  <g fill="#009aab" mask="url(#owl-mask-hero)">
+                    <path
+                      d="M42.5 16.5 C46.5 21 53.5 22 64 22 C74.5 22 81.5 21 85.5 16.5 C87 22 86.2 27.5 84 31.5 C87 36.5 87.5 42.5 84 48 C81 52 79 59 79 68 C79 75.5 72.5 82 64 82 C55.5 82 49 75.5 49 68 C49 59 47 52 44 48 C40.5 42.5 41 36.5 44 31.5 C41.8 27.5 41 22 42.5 16.5 Z"
                     />
-                    <div>
-                      <div class="mini-brand-title">Legislação Compilada do TRE-CE</div>
-                      <div class="mini-brand-sub">Consulta local via API de dados abertos</div>
-                    </div>
-                  </div>
-                  <div class="mini-search">Portaria TRE-CE nº 312/2026</div>
-                  <div class="mini-chips">
-                    <span class="mini-chip is-active">Todas</span>
-                    <span class="mini-chip">Port. TRE-CE</span>
-                    <span class="mini-chip">Resoluções</span>
-                    <span class="mini-chip">Provimentos</span>
-                  </div>
-                </div>
-                <div class="mini-list">
-                  <div class="mini-card">
-                    <div class="mini-card-top">
-                      <span class="mini-card-title">Portaria TRE-CE nº 312/2026</span>
-                      <span class="mini-card-badge">Port. TRE-CE</span>
-                    </div>
-                    <p class="mini-card-desc">
-                      Uso responsável de ferramentas de Inteligência Artificial no âmbito do
-                      TRE-CE.
-                    </p>
-                    <div class="mini-card-btns">
-                      <span class="mini-btn-p">Inserir no editor</span>
-                      <span class="mini-btn-s">Copiar</span>
-                    </div>
-                  </div>
+                    <path d="M44.5 50 C35 53 33 69 41.5 80 C48 75 51.5 64 49 54 Z" />
+                    <path d="M83.5 50 C93 53 95 69 86.5 80 C80 75 76.5 64 79 54 Z" />
+                    <path
+                      d="M24 83.5 C39 82.5 53 84.5 64 90 C75 84.5 89 82.5 104 83.5 L113 105 C95 104 79 105.5 64 111.5 C49 105.5 33 104 15 105 Z"
+                    />
+                    <path
+                      d="M11 107.5 L54 107.5 C57.5 113.5 70.5 113.5 74 107.5 L117 107.5 C119 107.5 120 109 120 110.8 C120 112.5 118.8 113.8 117 113.8 L75 113.8 C71 119 57 119 53 113.8 L11 113.8 C9.2 113.8 8 112.5 8 110.8 C8 109 9 107.5 11 107.5 Z"
+                    />
+                  </g>
 
-                  <div class="mini-card">
-                    <div class="mini-card-top">
-                      <span class="mini-card-title">Resolução TRE-CE nº 1.049/2024</span>
-                      <span class="mini-card-badge is-res">Resolução</span>
-                    </div>
-                    <p class="mini-card-desc">
-                      Política de Equidade Racial no âmbito da Justiça Eleitoral do Ceará.
-                    </p>
-                  </div>
+                  <!-- Discreto zZz vetorial puro (aparece apenas no modo cochilo) -->
+                  <g
+                    class="owl-zzz"
+                    fill="none"
+                    stroke="#007582"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path class="owl-z owl-z-1" d="M91 29 H97 L91 36 H97" stroke-width="2.1" />
+                    <path class="owl-z owl-z-2" d="M99 17 H108 L99 27 H108" stroke-width="2.4" />
+                    <path class="owl-z owl-z-3" d="M109 9 H115.5 L109 16 H115.5" stroke-width="2.0" />
+                  </g>
+                </svg>
+              </div>
 
-                  <div class="mini-card">
-                    <div class="mini-card-top">
-                      <span class="mini-card-title">Regimento Interno</span>
-                      <span class="mini-card-badge is-spec">Norma especial</span>
-                    </div>
-                    <p class="mini-card-desc">
-                      Mantém o texto digitado e vincula à Resolução TRE-CE nº 708/2018.
-                    </p>
-                  </div>
+              <div class="owl-status-pill" data-state="awake">
+                <span class="owl-status-dot" aria-hidden="true"></span>
+                <span data-owl-status>De olho · pausa de 7s para cochilar</span>
+              </div>
+
+              <p class="owl-stage-caption">
+                <b>Curiosidade:</b> a associação da coruja com a inteligência vem principalmente da mitologia grega, onde a ave acompanhava Atena, a deusa da sabedoria.  Para os antigos, o fato de a coruja ver com clareza na escuridão funcionava como uma metáfora para o conhecimento - a habilidade de perceber a verdade e compreender o que está oculto aos olhos comuns.
+              </p>
+
+              <a class="owl-stage-cta" href="#playground">Veja como funciona ↓</a>
+            </aside>
+          </article>
+
+          <!-- =================================================================
+               Playground Interativo da Extensão "Legislação Compilada do TRE-CE"
+               ================================================================= -->
+          <section
+            id="playground"
+            class="playground-shell"
+            aria-labelledby="titulo-playground"
+          >
+            <div id="tre-ce-playground">
+              <div class="pg-topbar">
+                <div>
+                  <span class="pg-kicker">Playground interativo · 100% client-side</span>
+                  <h3 id="titulo-playground" class="pg-title">
+                    Teste a extensão ao vivo antes de instalar
+                  </h3>
+                  <p class="pg-subtitle">
+                    Selecione <strong>Portaria TRE-CE nº 312/2026</strong> ou
+                    <strong>Regulamento da Secretaria</strong> na minuta abaixo e
+                    clique no ícone da coruja na barra do editor para abrir a janela da extensão.
+                  </p>
                 </div>
-                <div class="mini-footer">
-                  Projeto independente · Código-fonte (GitHub) · Dados abertos
+
+                <div id="pg-api-badge" class="pg-api-badge is-loading" role="status" aria-live="polite">
+                  <span class="pg-api-dot" aria-hidden="true"></span>
+                  <span id="pg-api-badge-text">Conectando à API pública do TRE-CE...</span>
                 </div>
               </div>
-              <p class="visual-caption">
-                Prévia ilustrativa com normas públicas de exemplo. Funciona diretamente no
-                navegador sem servidor intermediário.
-              </p>
+
+              <div class="pg-quickbar" role="group" aria-label="Atalhos rápidos de seleção na minuta">
+                <span class="pg-quick-label">Selecionar na minuta:</span>
+                <button
+                  type="button"
+                  class="pg-quick-chip"
+                  data-pg-select="Portaria TRE-CE nº 312/2026"
+                >
+                  "Portaria TRE-CE nº 312/2026"
+                </button>
+                <button type="button" class="pg-quick-chip" data-pg-select="Regulamento da Secretaria">
+                  "Regulamento da Secretaria"
+                </button>
+                <button
+                  type="button"
+                  class="pg-quick-chip"
+                  data-pg-select="Resolução TRE-CE nº 1.049/2024"
+                >
+                  "Resolução TRE-CE nº 1.049/2024"
+                </button>
+                <button id="pg-reset-btn" type="button" class="pg-reset-btn">
+                  Restaurar texto original
+                </button>
+              </div>
+
+              <div class="pg-workspace">
+                <!-- Simulador de editor web do SEI (CKEditor 5) -->
+                <div class="pg-editor-panel">
+                  <div class="pg-editor-chrome">
+                    <div class="pg-chrome-left">
+                      <span class="pg-dots" aria-hidden="true">
+                        <span></span><span></span><span></span>
+                      </span>
+                      <span class="pg-doc-title">Minuta Fictícia · Simulador de Editor Web</span>
+                    </div>
+                    <span id="pg-links-count" class="pg-links-count">Nenhum link inserido ainda</span>
+                  </div>
+
+                  <div class="pg-toolbar" role="toolbar" aria-label="Barra de ferramentas do editor">
+                    <button
+                      id="pg-owl-btn"
+                      type="button"
+                      class="pg-owl-toolbar-btn"
+                      title="Legislação Compilada do TRE-CE (Alt + Shift + L)"
+                      aria-label="Legislação Compilada do TRE-CE (Alt + Shift + L)"
+                      aria-haspopup="dialog"
+                      aria-expanded="false"
+                      aria-controls="pg-ext-popup"
+                    >
+                      <svg
+                        class="pg-btn-owl-icon"
+                        viewBox="0 0 128 128"
+                        width="20"
+                        height="20"
+                        aria-hidden="true"
+                      >
+                        <defs>
+                          <mask id="owl-mask-toolbar">
+                            <rect width="128" height="128" fill="white" />
+                            <circle cx="53.5" cy="36" r="8.2" fill="black" />
+                            <circle cx="74.5" cy="36" r="8.2" fill="black" />
+                            <circle cx="53.5" cy="36" r="4.1" fill="white" />
+                            <circle cx="74.5" cy="36" r="4.1" fill="white" />
+                            <path d="M64 49.5 L60.2 42.2 L67.8 42.2 Z" fill="black" />
+                            <path
+                              d="M44 49 C52 53 53 67 45 77 M84 49 C76 53 75 67 83 77"
+                              fill="none"
+                              stroke="black"
+                              stroke-width="3.6"
+                              stroke-linecap="round"
+                            />
+                            <path d="M64 85 L64 103" stroke="black" stroke-width="3.2" stroke-linecap="round" />
+                            <path
+                              d="M21 97.5 C36 96 49 97 62 103.5 M107 97.5 C92 96 79 97 66 103.5"
+                              fill="none"
+                              stroke="black"
+                              stroke-width="3.4"
+                              stroke-linecap="round"
+                            />
+                          </mask>
+                        </defs>
+                        <g fill="#009aab" mask="url(#owl-mask-toolbar)">
+                          <path
+                            d="M42.5 16.5 C46.5 21 53.5 22 64 22 C74.5 22 81.5 21 85.5 16.5 C87 22 86.2 27.5 84 31.5 C87 36.5 87.5 42.5 84 48 C81 52 79 59 79 68 C79 75.5 72.5 82 64 82 C55.5 82 49 75.5 49 68 C49 59 47 52 44 48 C40.5 42.5 41 36.5 44 31.5 C41.8 27.5 41 22 42.5 16.5 Z"
+                          />
+                          <path d="M44.5 50 C35 53 33 69 41.5 80 C48 75 51.5 64 49 54 Z" />
+                          <path d="M83.5 50 C93 53 95 69 86.5 80 C80 75 76.5 64 79 54 Z" />
+                          <path
+                            d="M24 83.5 C39 82.5 53 84.5 64 90 C75 84.5 89 82.5 104 83.5 L113 105 C95 104 79 105.5 64 111.5 C49 105.5 33 104 15 105 Z"
+                          />
+                          <path
+                            d="M11 107.5 L54 107.5 C57.5 113.5 70.5 113.5 74 107.5 L117 107.5 C119 107.5 120 109 120 110.8 C120 112.5 118.8 113.8 117 113.8 L75 113.8 C71 119 57 119 53 113.8 L11 113.8 C9.2 113.8 8 112.5 8 110.8 C8 109 9 107.5 11 107.5 Z"
+                          />
+                        </g>
+                      </svg>
+                    </button>
+
+                    <span class="pg-toolbar-sep" aria-hidden="true"></span>
+                    <button type="button" class="pg-fmt-btn" data-pg-cmd="bold" title="Negrito" aria-label="Negrito">
+                      <strong>B</strong>
+                    </button>
+                    <button type="button" class="pg-fmt-btn" data-pg-cmd="italic" title="Itálico" aria-label="Itálico">
+                      <em>I</em>
+                    </button>
+                    <button type="button" class="pg-fmt-btn" data-pg-cmd="underline" title="Sublinhado" aria-label="Sublinhado">
+                      <u>U</u>
+                    </button>
+                    <span class="pg-toolbar-sep" aria-hidden="true"></span>
+                    <button type="button" class="pg-fmt-btn" data-pg-cmd="justifyLeft" title="Alinhar à esquerda" aria-label="Alinhar à esquerda">
+                      <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true">
+                        <path d="M2 3h12v1.4H2V3Zm0 3.2h8.5v1.4H2V6.2Zm0 3.2h12v1.4H2V9.4Zm0 3.2h9.5V14H2v-1.4Z" />
+                      </svg>
+                    </button>
+                    <button type="button" class="pg-fmt-btn" data-pg-cmd="justifyFull" title="Justificar" aria-label="Justificar">
+                      <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true">
+                        <path d="M2 3h12v1.4H2V3Zm0 3.2h12v1.4H2V6.2Zm0 3.2h12v1.4H2V9.4Zm0 3.2h12V14H2v-1.4Z" />
+                      </svg>
+                    </button>
+                    <button type="button" class="pg-fmt-btn" data-pg-cmd="insertUnorderedList" title="Lista com marcadores" aria-label="Lista com marcadores">
+                      <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true">
+                        <path d="M2.5 3.7a1 1 0 1 1 0-2 1 1 0 0 1 0 2Zm2.5-1.7h9v1.4H5V2Zm-2.5 6.7a1 1 0 1 1 0-2 1 1 0 0 1 0 2ZM5 7h9v1.4H5V7Zm-2.5 6.7a1 1 0 1 1 0-2 1 1 0 0 1 0 2ZM5 12h9v1.4H5V12Z" />
+                      </svg>
+                    </button>
+                  </div>
+
+                  <div class="pg-editor-wrap">
+                    <div
+                      id="pg-editor"
+                      class="pg-editor"
+                      contenteditable="true"
+                      spellcheck="false"
+                      aria-label="Minuta fictícia editável para teste da extensão"
+                    >
+                      <div class="pg-editor-heading">Despacho de Exemplo (Minuta Fictícia)</div>
+                      <p>
+                        Em atenção à consulta formulada na etapa de planejamento, recomenda-se
+                        observar as diretrizes de uso responsável de inteligência artificial
+                        estabelecidas na Portaria TRE-CE nº 312/2026, bem como as competências
+                        administrativas previstas no Regulamento da Secretaria.
+                      </p>
+                      <p>
+                        Sugere-se, ainda, alinhar a iniciativa aos princípios da Resolução TRE-CE
+                        nº 1.049/2024 e aos deveres funcionais previstos no Código de Ética,
+                        mantendo a documentação acessível para consulta pública.
+                      </p>
+                      <p class="pg-editor-sign">
+                        Texto 100% fictício para demonstração · selecione uma norma acima e clique
+                        no ícone da coruja na barra de ferramentas.
+                      </p>
+                    </div>
+                  </div>
+
+                  <div class="pg-editor-statusbar">
+                    <span id="pg-selection-pill" class="pg-selection-pill">
+                      Selecione uma norma no texto e clique no ícone da coruja
+                    </span>
+                    <span>Clique em um link inserido para abrir a norma</span>
+                  </div>
+                </div>
+
+                <!-- Popup fiel à extensão oficial (oculto até clicar no botão da coruja) -->
+                <div
+                  id="pg-ext-popup"
+                  class="ext-popup"
+                  role="dialog"
+                  aria-label="Legislação Compilada do TRE-CE"
+                  tabindex="-1"
+                  hidden
+                >
+                  <div class="ext-app">
+                    <header class="ext-header">
+                      <div class="ext-header-main">
+                        <div class="ext-brand">
+                          <svg
+                            class="ext-brand-icon"
+                            viewBox="0 0 128 128"
+                            width="24"
+                            height="24"
+                            aria-hidden="true"
+                          >
+                            <defs>
+                              <mask id="owl-mask-popup">
+                                <rect width="128" height="128" fill="white" />
+                                <circle cx="53.5" cy="36" r="8.2" fill="black" />
+                                <circle cx="74.5" cy="36" r="8.2" fill="black" />
+                                <circle cx="53.5" cy="36" r="4.1" fill="white" />
+                                <circle cx="74.5" cy="36" r="4.1" fill="white" />
+                                <path d="M64 49.5 L60.2 42.2 L67.8 42.2 Z" fill="black" />
+                                <path
+                                  d="M44 49 C52 53 53 67 45 77 M84 49 C76 53 75 67 83 77"
+                                  fill="none"
+                                  stroke="black"
+                                  stroke-width="3.6"
+                                  stroke-linecap="round"
+                                />
+                                <path d="M64 85 L64 103" stroke="black" stroke-width="3.2" stroke-linecap="round" />
+                                <path
+                                  d="M21 97.5 C36 96 49 97 62 103.5 M107 97.5 C92 96 79 97 66 103.5"
+                                  fill="none"
+                                  stroke="black"
+                                  stroke-width="3.4"
+                                  stroke-linecap="round"
+                                />
+                              </mask>
+                            </defs>
+                            <g fill="#009aab" mask="url(#owl-mask-popup)">
+                              <path
+                                d="M42.5 16.5 C46.5 21 53.5 22 64 22 C74.5 22 81.5 21 85.5 16.5 C87 22 86.2 27.5 84 31.5 C87 36.5 87.5 42.5 84 48 C81 52 79 59 79 68 C79 75.5 72.5 82 64 82 C55.5 82 49 75.5 49 68 C49 59 47 52 44 48 C40.5 42.5 41 36.5 44 31.5 C41.8 27.5 41 22 42.5 16.5 Z"
+                              />
+                              <path d="M44.5 50 C35 53 33 69 41.5 80 C48 75 51.5 64 49 54 Z" />
+                              <path d="M83.5 50 C93 53 95 69 86.5 80 C80 75 76.5 64 79 54 Z" />
+                              <path
+                                d="M24 83.5 C39 82.5 53 84.5 64 90 C75 84.5 89 82.5 104 83.5 L113 105 C95 104 79 105.5 64 111.5 C49 105.5 33 104 15 105 Z"
+                              />
+                              <path
+                                d="M11 107.5 L54 107.5 C57.5 113.5 70.5 113.5 74 107.5 L117 107.5 C119 107.5 120 109 120 110.8 C120 112.5 118.8 113.8 117 113.8 L75 113.8 C71 119 57 119 53 113.8 L11 113.8 C9.2 113.8 8 112.5 8 110.8 C8 109 9 107.5 11 107.5 Z"
+                              />
+                            </g>
+                          </svg>
+                          <div class="ext-brand-text">
+                            <h4 class="ext-brand-title">Legislação Compilada do TRE-CE</h4>
+                            <p id="pg-ext-sync-status" class="ext-sync-status" aria-live="polite">
+                              Verificando base...
+                            </p>
+                          </div>
+                        </div>
+                        <button
+                          id="pg-ext-refresh"
+                          type="button"
+                          class="ext-btn-refresh"
+                          title="Atualizar base de normas"
+                          aria-label="Atualizar base de normas"
+                        >
+                          <svg class="ext-icon-refresh" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true">
+                            <path
+                              fill="currentColor"
+                              d="M17.65 6.35A7.96 7.96 0 0 0 12 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08A5.99 5.99 0 0 1 12 18c-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z"
+                            />
+                          </svg>
+                          <span>Atualizar</span>
+                        </button>
+                      </div>
+
+                      <div class="ext-search-wrap">
+                        <svg class="ext-search-icon" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">
+                          <path
+                            fill="currentColor"
+                            d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"
+                          />
+                        </svg>
+                        <input
+                          id="pg-ext-search"
+                          type="search"
+                          class="ext-search-input"
+                          placeholder="Buscar portaria, resolução, provimento..."
+                          autocomplete="off"
+                          spellcheck="false"
+                          aria-label="Buscar normas por número, ano ou assunto"
+                        />
+                        <button
+                          id="pg-ext-clear"
+                          type="button"
+                          class="ext-clear-btn"
+                          hidden
+                          aria-label="Limpar busca"
+                          title="Limpar busca"
+                        >
+                          &times;
+                        </button>
+                      </div>
+
+                      <div class="ext-chips" role="tablist" aria-label="Filtrar por tipo de norma">
+                        <button type="button" class="ext-chip is-active" data-pg-origin="todas" role="tab" aria-selected="true">
+                          Todas <span class="ext-chip-count" data-count-for="todas"></span>
+                        </button>
+                        <button type="button" class="ext-chip" data-pg-origin="tre-ce" role="tab" aria-selected="false">
+                          Port. TRE-CE <span class="ext-chip-count" data-count-for="tre-ce"></span>
+                        </button>
+                        <button type="button" class="ext-chip" data-pg-origin="cre" role="tab" aria-selected="false">
+                          Port. CRE-CE <span class="ext-chip-count" data-count-for="cre"></span>
+                        </button>
+                        <button type="button" class="ext-chip" data-pg-origin="conjuntas" role="tab" aria-selected="false">
+                          Conjuntas <span class="ext-chip-count" data-count-for="conjuntas"></span>
+                        </button>
+                        <button type="button" class="ext-chip" data-pg-origin="resolucoes" role="tab" aria-selected="false">
+                          Resoluções <span class="ext-chip-count" data-count-for="resolucoes"></span>
+                        </button>
+                        <button type="button" class="ext-chip" data-pg-origin="provimentos" role="tab" aria-selected="false">
+                          Provimentos <span class="ext-chip-count" data-count-for="provimentos"></span>
+                        </button>
+                      </div>
+                    </header>
+
+                    <div id="pg-ext-banner" class="ext-banner ext-banner-warn" hidden role="status">
+                      <span id="pg-ext-banner-text"></span>
+                      <button id="pg-retry-live" type="button" class="ext-banner-retry" hidden>
+                        Tentar ao vivo
+                      </button>
+                    </div>
+
+                    <div class="ext-content" id="pg-ext-content">
+                      <div id="pg-ext-meta" class="ext-results-meta" hidden></div>
+
+                      <section id="pg-state-loading" class="ext-state-box" hidden aria-live="polite">
+                        <div class="ext-spinner" aria-hidden="true"></div>
+                        <p class="ext-state-title">Consultando normas públicas do TRE-CE...</p>
+                        <p class="ext-state-desc">
+                          A primeira sincronização fica salva em cache local por 24 horas.
+                        </p>
+                      </section>
+
+                      <section id="pg-state-error" class="ext-state-box" hidden role="alert">
+                        <p class="ext-state-title">Não foi possível consultar a API do TRE-CE</p>
+                        <p id="pg-error-detail" class="ext-state-desc">
+                          A API pública pode estar temporariamente lenta ou indisponível.
+                        </p>
+                        <button id="pg-state-retry-btn" type="button" class="ext-btn-primary">
+                          Tentar novamente
+                        </button>
+                      </section>
+
+                      <section id="pg-state-empty" class="ext-state-box" hidden aria-live="polite">
+                        <p class="ext-state-title">Nenhuma norma encontrada</p>
+                        <p id="pg-empty-detail" class="ext-state-desc">
+                          Tente outro número (ex.: 312/2026), termo da ementa ou mude o filtro.
+                        </p>
+                      </section>
+
+                      <ul id="pg-ext-list" class="ext-results-list" aria-label="Normas encontradas"></ul>
+                    </div>
+
+                    <div id="pg-ext-toast" class="ext-toast" hidden role="status" aria-live="polite"></div>
+
+                    <footer class="ext-footer">
+                      Projeto independente, sem vínculo oficial com o TRE-CE &middot;
+                      <a
+                        class="ext-footer-link"
+                        href="https://github.com/luthiano/tre-ce-legislacao-compilada-linker"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        Código-fonte (GitHub)
+                      </a>
+                      &middot;
+                      <a
+                        class="ext-footer-link"
+                        href="https://apps.tre-ce.jus.br/tre/api/get-docs/docs#/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        Dados abertos
+                      </a>
+                    </footer>
+                  </div>
+                </div>
+              </div>
+
+              <div id="pg-toast" class="pg-toast" hidden role="status" aria-live="polite"></div>
+
+              <div class="pg-convert-bar">
+                <div class="pg-convert-copy">
+                  <strong>Leve essa agilidade para o seu dia a dia:</strong> a extensão funciona
+                  diretamente no SEI, Google Docs e Word Online — 100% local, sem telemetria e em código aberto.
+                </div>
+                <div class="pg-convert-actions">
+                  <a
+                    class="btn btn-teal"
+                    href="https://microsoftedge.microsoft.com/addons/detail/legisla%C3%A7%C3%A3o-compilada-do-t/ifnodcofkhncanfjpakdjijhpcacdifl"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Instalar no Edge
+                  </a>
+                  <a
+                    class="btn btn-ghost-light"
+                    href="https://github.com/luthiano/tre-ce-legislacao-compilada-linker"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Código-fonte
+                  </a>
+                </div>
+              </div>
             </div>
-          </article>
+          </section>
 
           <div class="notice-box" style="margin-top: 24px">
             <strong>Aviso de independência:</strong> este site e o projeto listado são iniciativas
@@ -325,13 +795,7 @@
       <div class="container footer-inner">
         <div>© 2026 Luthiano Vasconcelos · Hospedado em GitHub Pages</div>
         <div class="footer-links">
-          <a
-            href="https://github.com/luthiano"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            GitHub
-          </a>
+          <a href="https://github.com/luthiano" target="_blank" rel="noopener noreferrer">GitHub</a>
           <a
             href="https://github.com/luthiano/tre-ce-legislacao-compilada-linker"
             target="_blank"
@@ -349,5 +813,8 @@
         </div>
       </div>
     </footer>
+
+    <script src="js/coruja-interativa.js" defer></script>
+    <script src="js/playground-tre-ce.js" defer></script>
   </body>
 </html>
