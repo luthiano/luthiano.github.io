@@ -12,16 +12,11 @@ Vitrine pessoal de projetos open-source e utilitários baseados em dados públic
 - `assets/favicon.svg`: marca vetorial da vitrine.
 - `assets/coruja-legislacao-tre-ce.svg`: ícone da extensão **Legislação Compilada do TRE-CE**.
 - `assets/free-fit-viewer-icon.png`: ícone do aplicativo **Free FIT Viewer**.
-- `CNAME`: mapeamento do domínio personalizado `luthiano.com` (preservado no repositório).
 
 ## Projetos em destaque
 
-- **Legislação Compilada do TRE-CE (v1.0.0):** [Instalar no Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/legisla%C3%A7%C3%A3o-compilada-do-t/ifnodcofkhncanfjpakdjijhpcacdifl) · [Código-fonte no GitHub](https://github.com/luthiano/tre-ce-legislacao-compilada-linker)
+- **Legislação Compilada do TRE-CE (v1.0.0):** [Instalar no Google Chrome](https://chromewebstore.google.com/detail/legisla%C3%A7%C3%A3o-compilada-do-t/cdngcapoapafkcgjkplkpmkcknggokke) · [Instalar no Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/legisla%C3%A7%C3%A3o-compilada-do-t/ifnodcofkhncanfjpakdjijhpcacdifl) ·[Código-fonte no GitHub](https://github.com/luthiano/tre-ce-legislacao-compilada-linker)
 - **Free FIT Viewer (v0.2.0):** [Abrir aplicativo](https://luthiano.com/free-fit-viewer/) · [Código-fonte no GitHub](https://github.com/luthiano/free-fit-viewer)
-
-## Atualização após aprovação na Chrome Web Store
-
-Quando a extensão for publicada na Chrome Web Store, substitua o badge `Chrome Web Store (aguardando homologação)` em `index.html` (seção `#destaque`, bloco `.store-actions`) pelo link direto da página da loja.
 
 ## Aviso
 
