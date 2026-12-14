@@ -4,16 +4,20 @@ Vitrine pessoal de projetos open-source e utilitários baseados em dados públic
 
 ## Estrutura
 
-- `index.html` e `styles.css`: página inicial estática, responsiva e sem dependências externas.
+- `index.html` e `styles.css`: página inicial estática, responsiva, acessível (com widget oficial VLibras) e sem dependências de build.
+- `sobre/index.html`: página `luthiano.com/sobre` com informações públicas sobre trajetória, princípios e perfis públicos.
 - `js/coruja-interativa.js`: animação em SVG puro da coruja (olhar acompanhando o cursor, piscadas e modo cochilo, com suporte a `prefers-reduced-motion`).
+- `js/onca-interativa.js`: versão interativa em SVG da logomarca da onça-pintada do **Free FIT Viewer** (olhos acompanhando o cursor, piscadas orgânicas e modo cochilo após 7 segundos de inatividade, com suporte a `prefers-reduced-motion`).
 - `js/playground-tre-ce.js`: simulador interativo 100% client-side da extensão **Legislação Compilada do TRE-CE**, com consulta ao vivo à API pública do TRE-CE e fallback offline.
 - `assets/favicon.svg`: marca vetorial da vitrine.
 - `assets/coruja-legislacao-tre-ce.svg`: ícone da extensão **Legislação Compilada do TRE-CE**.
+- `assets/free-fit-viewer-icon.png`: ícone do aplicativo **Free FIT Viewer**.
 - `CNAME`: mapeamento do domínio personalizado `luthiano.com` (preservado no repositório).
 
-## Projeto em destaque
+## Projetos em destaque
 
 - **Legislação Compilada do TRE-CE (v1.0.0):** [Instalar no Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/legisla%C3%A7%C3%A3o-compilada-do-t/ifnodcofkhncanfjpakdjijhpcacdifl) · [Código-fonte no GitHub](https://github.com/luthiano/tre-ce-legislacao-compilada-linker)
+- **Free FIT Viewer (v0.2.0):** [Abrir aplicativo](https://luthiano.com/free-fit-viewer/) · [Código-fonte no GitHub](https://github.com/luthiano/free-fit-viewer)
 
 ## Atualização após aprovação na Chrome Web Store
 
