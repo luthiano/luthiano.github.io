@@ -6,12 +6,12 @@
     <title>Luthiano Vasconcelos · Ferramentas Abertas</title>
     <meta
       name="description"
-      content="Projetos pessoais de código aberto voltados à produtividade."
+      content="Projetos pessoais de código aberto voltados à produtividade, consulta de dados públicos e ecossistema aberto de telemetria esportiva."
     />
     <meta property="og:title" content="Luthiano Vasconcelos · Projetos Open-Source" />
     <meta
       property="og:description"
-      content="Ferramentas abertas, enxutas e 100% locais para consulta de normas públicas e análise de arquivos .fit."
+      content="Ferramentas abertas, enxutas e 100% locais para consulta de normas públicas, análise de arquivos .fit, automação no Google Calendar e mapa de consistência de treinos."
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://luthiano.com/" />
@@ -35,6 +35,7 @@
           <nav aria-label="Navegação principal">
             <ul class="nav-links">
               <li><a class="nav-link" href="#destaque">Projetos</a></li>
+              <li><a class="nav-link" href="#ecossistema-esportivo">Esporte &amp; Dados</a></li>
               <li><a class="nav-link" href="/sobre/">Quem sou eu?</a></li>
             </ul>
           </nav>
@@ -126,7 +127,8 @@
             código aberto e automação, com foco em produtividade, simplicidade e utilidade cotidiana.
           </p>
           <div class="hero-actions">
-            <a class="btn btn-teal" href="#destaque">Projetos</a>
+            <a class="btn btn-teal" href="#destaque">Explorar projetos</a>
+            <a class="btn btn-secondary" href="#heatmap-live">Ver heatmap ao vivo</a>
             <a class="btn btn-secondary" href="/sobre/">Sobre mim</a>
             <a
               class="btn btn-secondary"
@@ -137,6 +139,37 @@
               Ver repositórios no GitHub
             </a>
           </div>
+
+          <nav class="quick-projects-grid" aria-label="Acesso rápido aos projetos">
+            <a class="quick-project-pill" href="#destaque">
+              <span class="quick-project-icon" aria-hidden="true">🦉</span>
+              <span class="quick-project-meta">
+                <span class="quick-project-name">Legislação Compilada do TRE-CE</span>
+                <span class="quick-project-sub">Consulte as normas do TRE-CE · Extensão para Chrome/Edge · <em>Playground</em> para testes</span>
+              </span>
+            </a>
+            <a class="quick-project-pill" href="#free-fit-viewer">
+              <span class="quick-project-icon" aria-hidden="true">🐆</span>
+              <span class="quick-project-meta">
+                <span class="quick-project-name">Free FIT Viewer</span>
+                <span class="quick-project-sub">Analise arquivos <code>.fit</code> salvos no Google Drive™ · Disponível no Google Workspace Marketplace</span>
+              </span>
+            </a>
+            <a class="quick-project-pill" href="#fit2cal">
+              <span class="quick-project-icon" aria-hidden="true">📅</span>
+              <span class="quick-project-meta">
+                <span class="quick-project-name">fit2cal</span>
+                <span class="quick-project-sub">Registre automaticamente seus treinos no Google Agenda™ e no GitHub Gist</span>
+              </span>
+            </a>
+            <a class="quick-project-pill is-live-highlight" href="#heatmap-live">
+              <span class="quick-project-icon" aria-hidden="true">🟩</span>
+              <span class="quick-project-meta">
+                <span class="quick-project-name">workout-heatmap</span>
+                <span class="quick-project-sub">Publique seu mapa de consistência ao vivo</span>
+              </span>
+            </a>
+          </nav>
         </div>
       </section>
 
@@ -788,15 +821,88 @@
         </div>
       </section>
 
+      <!-- =================================================================
+           Ecossistema Aberto de Telemetria Esportiva (Pipeline Interativo)
+           ================================================================= -->
+      <section
+        id="ecossistema-esportivo"
+        class="section eco-banner-section"
+        aria-labelledby="titulo-ecossistema-esportivo"
+      >
+        <div class="container">
+          <div class="eco-pipeline-shell">
+            <div class="eco-pipeline-head">
+              <div>
+                <span class="pg-kicker">Ecossistema aberto de telemetria esportiva · 3 projetos conectados</span>
+                <h2 id="titulo-ecossistema-esportivo">
+                  Do relógio ao mapa de consistência, sem servidor e sem expor GPS
+                </h2>
+                <p>
+                  Clique em qualquer etapa abaixo para ver como <strong>Free FIT Viewer</strong>,
+                  <strong>fit2cal</strong> e <strong>workout-heatmap</strong> trabalham juntos preservando
+                  privacidade por arquitetura.
+                </p>
+              </div>
+              <a class="pipe-detail-cta" href="#heatmap-live">Ir para os dados reais ↓</a>
+            </div>
+
+            <div class="eco-pipeline-track" role="group" aria-label="Etapas do ecossistema esportivo">
+              <button type="button" class="pipe-node" data-pipe-stage="drive" aria-pressed="false">
+                <span class="pipe-step">01 · Origem</span>
+                <span class="pipe-title">Google Drive™ (.fit)</span>
+                <span class="pipe-sub">Arquivos brutos privados do relógio na sua pasta.</span>
+              </button>
+              <span class="pipe-arrow" aria-hidden="true"></span>
+              <button type="button" class="pipe-node" data-pipe-stage="viewer" aria-pressed="false">
+                <span class="pipe-step">02 · Inspeção</span>
+                <span class="pipe-title">Free FIT Viewer</span>
+                <span class="pipe-sub">Abre o .fit do evento/Drive 100% no navegador.</span>
+              </button>
+              <span class="pipe-arrow" aria-hidden="true"></span>
+              <button type="button" class="pipe-node is-active" data-pipe-stage="fit2cal" aria-pressed="true">
+                <span class="pipe-step">03 · Automação</span>
+                <span class="pipe-title">fit2cal</span>
+                <span class="pipe-sub">Apps Script: agenda com anexo + Gist anônimo diário.</span>
+              </button>              
+              <span class="pipe-arrow" aria-hidden="true"></span>
+              <button type="button" class="pipe-node" data-pipe-stage="heatmap" aria-pressed="false">
+                <span class="pipe-step">04 · Vitrine</span>
+                <span class="pipe-title">workout-heatmap</span>
+                <span class="pipe-sub">Web Component estático lendo apenas o Gist público.</span>
+              </button>
+            </div>
+
+            <div class="pipe-detail-box" aria-live="polite">
+              <div class="pipe-detail-copy">
+                <span id="pipe-detail-badge" class="pipe-detail-badge">Etapa 3 · Automação self-hosted</span>
+                <h3 id="pipe-detail-title">fit2cal (Google Apps Script) → Agenda + Gist anônimo</h3>
+                <p id="pipe-detail-text">
+                  Lê novos .fit a cada 30 min sem duplicatas, cria eventos com emoji e anexo .fit na sua Agenda e publica 1x/dia apenas o resumo anônimo (data, minutos, km, modalidade) em um Gist.
+                </p>
+                <span id="pipe-detail-privacy" class="pipe-detail-privacy">
+                  Privacidade: roda na sua conta Google; GPS bruto nunca entra na descrição nem no Gist.
+                </span>
+              </div>
+              <a id="pipe-detail-cta" class="pipe-detail-cta" href="#fit2cal">Testar simulador do fit2cal ↓</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section id="free-fit-viewer" class="section fit-section" aria-labelledby="titulo-fit-viewer">
         <div class="container">
           <div class="section-head">
-            <span class="section-label">Aplicativo web open-source</span>
+            <span class="section-label">Aplicativo web open-source · Google Workspace Marketplace</span>
             <h2 id="titulo-fit-viewer">Free FIT Viewer</h2>
             <p>
               Visualizador gratuito, bilíngue (PT/EN) e 100% local para arquivos esportivos
               <code>.fit</code> (Amazfit®/Zepp®, Garmin®, COROS®, Polar® e Suunto®), direto no navegador ou
-              integrado ao Google Drive™.
+              integrado ao Google Drive™ — disponível oficialmente no
+              <a
+                href="https://workspace.google.com/marketplace/app/free_fit_viewer/372977403655"
+                target="_blank"
+                rel="noopener noreferrer"
+              >Google Workspace Marketplace</a>.
             </p>
           </div>
 
@@ -806,6 +912,7 @@
                 <div>
                   <h3 class="project-title">Free FIT Viewer</h3>
                   <div class="badge-row">
+                    <span class="badge badge-teal">Google Workspace Marketplace</span>
                     <span class="badge badge-teal">Integrado ao Google Drive™</span>
                     <span class="badge badge-navy">Licença MIT</span>
                     <span class="badge badge-navy">Privacidade total</span>
@@ -842,8 +949,16 @@
               </ul>
 
               <div class="store-actions">
-                <a class="btn btn-teal" href="https://luthiano.com/free-fit-viewer/">
-                  Abrir Free FIT Viewer
+                <a
+                  class="btn btn-teal"
+                  href="https://workspace.google.com/marketplace/app/free_fit_viewer/372977403655"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Instalar no Google Workspace Marketplace
+                </a>
+                <a class="btn btn-secondary" href="https://luthiano.com/free-fit-viewer/">
+                  Abrir aplicativo web
                 </a>
                 <a
                   class="btn btn-primary"
@@ -1027,6 +1142,467 @@
               </a>
             </aside>
           </article>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           Projeto 3: fit2cal (Google Apps Script · Drive -> Calendar + Gist)
+           ================================================================= -->
+      <section id="fit2cal" class="section fit-section" aria-labelledby="titulo-fit2cal">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-label">Automação esportiva · Google Apps Script</span>
+            <h2 id="titulo-fit2cal">fit2cal</h2>
+            <p>
+              Sincronize automaticamente seus arquivos de treino <code>.fit</code> do Google Drive™ como
+              eventos reais no <strong>Google Calendar™</strong> — com anexo nativo do arquivo, emoji por
+              modalidade, suporte outdoor/indoor e exportador diário para o <code>workout-heatmap</code>,
+              rodando 100% na sua própria conta Google.
+            </p>
+          </div>
+
+          <article class="featured-card">
+            <div class="featured-body">
+              <div class="project-header">
+                <div>
+                  <h3 class="project-title">fit2cal</h3>
+                  <div class="badge-row">
+                    <span class="badge badge-teal">Google Apps Script™</span>
+                    <span class="badge badge-teal">Drive™ → Calendar™</span>
+                    <span class="badge badge-navy">Licença MIT</span>
+                    <span class="badge badge-navy">Zero servidor</span>
+                  </div>
+                </div>
+              </div>
+
+              <p class="featured-desc">
+                Transforma sua pasta de treinos <code>.fit</code> em uma linha do tempo viva na sua
+                agenda, sem intermediários, sem assinatura SaaS e sem revisão OAuth: o parser
+                <code>.fit</code> em JavaScript puro roda diretamente na sua própria conta Google.
+              </p>
+
+              <ul class="feature-list">
+                <li>
+                  <strong>Backfill seguro + sync a cada 30 min</strong>
+                  Importa todo o histórico em lotes automáticos e garante zero duplicatas via
+                  <code>fitFileId</code> em <code>extendedProperties</code>.
+                </li>
+                <li>
+                  <strong>Anexo nativo do <code>.fit</code> no evento</strong>
+                  Vincula o arquivo do Drive direto na Agenda (<code>supportsAttachments</code>) para
+                  abrir mapa e gráficos em 1 clique no <a href="#free-fit-viewer">Free FIT Viewer</a>.
+                </li>
+                <li>
+                  <strong>Outdoor, indoor e privacidade de local</strong>
+                  Títulos com emoji para corrida, ciclismo, musculação, esteira e piscina; geocodificação
+                  nativa no modo <code>area</code> (<em>Bairro, Cidade - UF</em>) para não expor endereço.
+                </li>
+                <li>
+                  <strong>Módulos extras: Strava® CSV &amp; Gist</strong>
+                  Inclui <code>ArchiveCsvImport.gs</code> (importação histórica híbrida com rollback) e
+                  <code>ExportHeatmapGist.gs</code> para alimentar o <a href="#workout-heatmap">workout-heatmap</a>.
+                </li>
+              </ul>
+
+              <div class="store-actions">
+                <a
+                  class="btn btn-teal"
+                  href="https://github.com/luthiano/fit2cal#como-instalar-e-usar-5-minutos"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Guia de instalação (5 min)
+                </a>
+                <a
+                  class="btn btn-primary"
+                  href="https://github.com/luthiano/fit2cal"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Código-fonte no GitHub
+                </a>
+                <a class="btn btn-secondary" href="#heatmap-live">Ver dados exportados ↓</a>
+              </div>
+
+              <div class="source-links">
+                <strong>Módulos e documentação:</strong>
+                <a
+                  href="https://github.com/luthiano/fit2cal/blob/main/extras/ExportHeatmapGist.gs"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  ExportHeatmapGist.gs
+                </a>
+                ·
+                <a
+                  href="https://github.com/luthiano/fit2cal/blob/main/extras/ArchiveCsvImport.gs"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  ArchiveCsvImport.gs
+                </a>
+                ·
+                <a
+                  href="https://github.com/luthiano/fit2cal/blob/main/LICENSE"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Licença MIT
+                </a>
+              </div>
+            </div>
+
+            <!-- Palco interativo do fit2cal: simulador de evento na Agenda + linha do Gist -->
+            <aside class="fit2cal-stage" aria-label="Simulador interativo de evento gerado pelo fit2cal">
+              <div class="f2c-sim-header">
+                <span class="f2c-sim-kicker">Simulador de evento</span>
+                <span id="f2c-sim-badge" class="f2c-sim-badge">Outdoor · modo area</span>
+              </div>
+
+              <div class="f2c-sample-pills" role="group" aria-label="Escolher tipo de treino de exemplo">
+                <button type="button" class="f2c-pill is-active" data-f2c-sample="run" aria-pressed="true">
+                  🏃‍♂️ Corrida
+                </button>
+                <button type="button" class="f2c-pill" data-f2c-sample="strength" aria-pressed="false">
+                  🏋️ Musculação
+                </button>
+                <button type="button" class="f2c-pill" data-f2c-sample="ride" aria-pressed="false">
+                  🚴 Ciclismo
+                </button>
+              </div>
+
+              <div class="f2c-file-chip" title="Arquivo .fit de entrada no Google Drive">
+                <span>Entrada Drive:</span>
+                <strong id="f2c-sim-file">2026-12-16_corrida_zona2.fit</strong>
+              </div>
+
+              <div class="f2c-cal-card" aria-live="polite">
+                <div id="f2c-sim-title" class="f2c-cal-title">🏃‍♂️ Corrida · 10,0 km (52 min)</div>
+                <div class="f2c-cal-meta">
+                  <span aria-hidden="true">🕒</span>
+                  <span id="f2c-sim-when">Quarta, 16 de dezembro · 05:30 – 06:22</span>
+                </div>
+                <div id="f2c-sim-loc-row" class="f2c-cal-meta">
+                  <span aria-hidden="true">📍</span>
+                  <span id="f2c-sim-loc">Beira-Mar, Fortaleza - CE (exemplo ilustrativo)</span>
+                </div>
+                <div id="f2c-sim-metrics" class="f2c-cal-metrics">
+                  Ritmo médio: 5:12 /km · Zona aeróbica (Z2) · Ganho alt.: 38 m
+                </div>
+                <a class="f2c-cal-attach" href="https://luthiano.com/free-fit-viewer/">
+                  <span aria-hidden="true">📎</span>
+                  <span id="f2c-sim-attach">2026-12-16_corrida_zona2.fit</span>
+                </a>
+              </div>
+
+              <div class="f2c-sim-footer">
+                <button
+                  id="f2c-privacy-toggle"
+                  type="button"
+                  class="f2c-privacy-btn"
+                  aria-pressed="false"
+                >
+                  Local: modo area (bairro)
+                </button>
+                <div class="f2c-gist-preview">
+                  <span class="f2c-gist-label">Exportado ao Gist (100% anônimo)</span>
+                  <code id="f2c-sim-gist">"2026-12-16": { "count": 1, "minutes": 52, "km": 10, "types": ["run"] }</code>
+                </div>
+              </div>
+            </aside>
+          </article>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           Projeto 4: workout-heatmap (Web Component + Dados Reais ao Vivo)
+           ================================================================= -->
+      <section id="workout-heatmap" class="section fit-section" aria-labelledby="titulo-workout-heatmap">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-label">Web Component · Dados reais ao vivo</span>
+            <h2 id="titulo-workout-heatmap">workout-heatmap</h2>
+            <p>
+              Widget open-source, 100% estático e sem dependências inspirado no calendário de contribuições
+              do GitHub® para exibir sua <strong>consistência anual de treinos</strong> em sites pessoais,
+              blogs, Notion ou no <code>README.md</code> do GitHub.
+            </p>
+          </div>
+
+          <article class="featured-card">
+            <div class="featured-body">
+              <div class="project-header">
+                <div>
+                  <h3 class="project-title">workout-heatmap</h3>
+                  <div class="badge-row">
+                    <span class="badge badge-teal">Web Component nativo</span>
+                    <span class="badge badge-teal">iframe + SVG estático</span>
+                    <span class="badge badge-navy">Licença MIT</span>
+                    <span class="badge badge-navy">Privacidade por arquitetura</span>
+                  </div>
+                </div>
+              </div>
+
+              <p class="featured-desc">
+                Incorpore uma grade interativa de treinos com apenas duas linhas de HTML. O componente
+                usa Shadow DOM isolado, alterna temas claro e escuro automaticamente, oferece 4 paletas e
+                lê qualquer <code>workouts.json</code> público (via <code>fit2cal</code>, GitHub Action do
+                Strava® ou CSV local).
+              </p>
+
+              <ul class="feature-list">
+                <li>
+                  <strong>Justo para qualquer modalidade</strong>
+                  Intensidade padrão por <strong>minutos ativos</strong> (equilibrando corrida, ciclismo e
+                  musculação), com troca instantânea para distância (km) ou contagem.
+                </li>
+                <li>
+                  <strong>Filtros clicáveis e totais anuais</strong>
+                  Filtre por modalidade, alterne entre últimos 12 meses ou anos fechados e exiba dias ativos,
+                  horas, km e maior sequência.
+                </li>
+                <li>
+                  <strong>3 formatos no mesmo repositório</strong>
+                  Web Component (<code>&lt;workout-heatmap&gt;</code>), <code>iframe</code> para Notion/blogs
+                  e gerador de SVG bilíngue para perfis do GitHub®.
+                </li>
+                <li>
+                  <strong>Zero GPS, zero FC, zero backend</strong>
+                  Publica somente agregados diários (<code>YYYY-MM-DD</code>, minutos, km e modalidade),
+                  protegendo localização, horários exatos e biometria.
+                </li>
+              </ul>
+
+              <div class="store-actions">
+                <a class="btn btn-teal" href="#heatmap-live">Interagir com meus dados reais ↓</a>
+                <a class="btn btn-secondary" href="https://luthiano.com/workout-heatmap/">
+                  Abrir configurador &amp; CSV local
+                </a>
+                <a
+                  class="btn btn-primary"
+                  href="https://github.com/luthiano/workout-heatmap"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Código-fonte
+                </a>
+              </div>
+
+              <div class="source-links">
+                <strong>Links úteis:</strong>
+                <a href="https://luthiano.com/workout-heatmap/">Página do projeto &amp; gerador de snippet</a>
+                ·
+                <a
+                  href="https://gist.githubusercontent.com/luthiano/c6a232fa334877be33cf05fc4cf7255c/raw/workouts.json"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  JSON real no GitHub Gist
+                </a>
+                ·
+                <a
+                  href="https://github.com/luthiano"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  SVG ao vivo no perfil GitHub
+                </a>
+              </div>
+            </div>
+
+            <aside class="wh-stage" aria-label="Prévia visual e formatos do workout-heatmap">
+              <div class="wh-mini-matrix" aria-hidden="true">
+                <i class="l1"></i><i class="l3"></i><i class="l0"></i><i class="l2"></i><i class="l4"></i><i class="l1"></i><i class="l3"></i>
+                <i class="l0"></i><i class="l2"></i><i class="l4"></i><i class="l3"></i><i class="l1"></i><i class="l0"></i><i class="l2"></i>
+                <i class="l2"></i><i class="l4"></i><i class="l1"></i><i class="l0"></i><i class="l3"></i><i class="l4"></i><i class="l2"></i>
+                <i class="l3"></i><i class="l1"></i><i class="l2"></i><i class="l4"></i><i class="l2"></i><i class="l3"></i><i class="l0"></i>
+                <i class="l1"></i><i class="l0"></i><i class="l3"></i><i class="l2"></i><i class="l4"></i><i class="l2"></i><i class="l4"></i>
+              </div>
+
+              <div class="wh-formats-row">
+                <span class="wh-format-chip">&lt;workout-heatmap&gt;</span>
+                <span class="wh-format-chip">iframe</span>
+                <span class="wh-format-chip">GitHub SVG</span>
+              </div>
+
+              <p class="fit-stage-caption">
+                <strong>Atualização automática diária:</strong> o <code>fit2cal</code> agrega os treinos
+                às 04h e publica apenas o JSON anônimo no Gist — alimentando ao mesmo tempo este site e o
+                perfil no GitHub.
+              </p>
+
+              <a class="fit-stage-cta" href="#heatmap-live">Ver dados reais abaixo ↓</a>
+            </aside>
+          </article>
+
+          <!-- ===============================================================
+               Demonstração Ao Vivo do workout-heatmap com Dados Reais
+               =============================================================== -->
+          <section
+            id="heatmap-live"
+            class="wh-showcase-shell"
+            aria-labelledby="titulo-heatmap-live"
+          >
+            <div class="pg-topbar">
+              <div>
+                <span class="pg-kicker">Demonstração ao vivo · Dados reais via fit2cal + GitHub Gist</span>
+                <h3 id="titulo-heatmap-live" class="pg-title">
+                  Minha consistência real de treinos — direto do Gist público
+                </h3>
+                <p class="pg-subtitle">
+                  O widget abaixo consome meu <code>workouts.json</code> real atualizado diariamente.
+                  Troque a paleta, a métrica, o tema ou o idioma para testar o Web Component ao vivo, e
+                  passe o cursor (ou navegue por teclado) sobre qualquer dia da grade.
+                </p>
+              </div>
+
+              <div id="wh-live-status" class="pg-api-badge is-loading" role="status" aria-live="polite">
+                <span class="pg-api-dot" aria-hidden="true"></span>
+                <span id="wh-live-status-text">Carregando dados reais do Gist...</span>
+              </div>
+            </div>
+
+            <!-- Barra de controles ao vivo sobre o Web Component -->
+            <div class="wh-controls-bar" role="region" aria-label="Controles ao vivo do widget workout-heatmap">
+              <div class="wh-ctrl-group" role="group" aria-label="Paleta de cores">
+                <span class="wh-ctrl-label">Paleta:</span>
+                <button type="button" class="wh-ctrl-btn is-active" data-wh-attr="palette" data-wh-val="teal" aria-pressed="true">
+                  <i class="wh-swatch" style="background: #009aab"></i>Teal
+                </button>
+                <button type="button" class="wh-ctrl-btn" data-wh-attr="palette" data-wh-val="green" aria-pressed="false">
+                  <i class="wh-swatch" style="background: #30a14e"></i>GitHub
+                </button>
+                <button type="button" class="wh-ctrl-btn" data-wh-attr="palette" data-wh-val="orange" aria-pressed="false">
+                  <i class="wh-swatch" style="background: #f27427"></i>Orange
+                </button>
+                <button type="button" class="wh-ctrl-btn" data-wh-attr="palette" data-wh-val="blue" aria-pressed="false">
+                  <i class="wh-swatch" style="background: #257de3"></i>Ocean
+                </button>
+              </div>
+
+              <div class="wh-ctrl-group" role="group" aria-label="Métrica de intensidade">
+                <span class="wh-ctrl-label">Métrica:</span>
+                <button type="button" class="wh-ctrl-btn is-active" data-wh-attr="metric" data-wh-val="minutes" aria-pressed="true">
+                  Minutos
+                </button>
+                <button type="button" class="wh-ctrl-btn" data-wh-attr="metric" data-wh-val="km" aria-pressed="false">
+                  Distância (km)
+                </button>
+                <button type="button" class="wh-ctrl-btn" data-wh-attr="metric" data-wh-val="count" aria-pressed="false">
+                  Treinos
+                </button>
+              </div>
+
+              <div class="wh-ctrl-group" role="group" aria-label="Tema visual do widget">
+                <span class="wh-ctrl-label">Tema:</span>
+                <button type="button" class="wh-ctrl-btn is-active" data-wh-attr="theme" data-wh-val="light" aria-pressed="true">
+                  ☀ Claro
+                </button>
+                <button type="button" class="wh-ctrl-btn" data-wh-attr="theme" data-wh-val="dark" aria-pressed="false">
+                  ☾ Escuro
+                </button>
+              </div>
+
+              <div class="wh-ctrl-group" role="group" aria-label="Idioma do widget">
+                <span class="wh-ctrl-label">Idioma:</span>
+                <button type="button" class="wh-ctrl-btn is-active" data-wh-attr="lang" data-wh-val="pt-BR" aria-pressed="true">
+                  PT-BR
+                </button>
+                <button type="button" class="wh-ctrl-btn" data-wh-attr="lang" data-wh-val="en" aria-pressed="false">
+                  EN
+                </button>
+              </div>
+            </div>
+
+            <!-- Web Component oficial alimentado pelo Gist real -->
+            <div class="wh-widget-frame">
+              <workout-heatmap
+                id="luthiano-live-heatmap"
+                src="https://gist.githubusercontent.com/luthiano/c6a232fa334877be33cf05fc4cf7255c/raw/workouts.json"
+                palette="teal"
+                metric="minutes"
+                theme="light"
+                lang="pt-BR"
+                show-totals="true"
+                show-controls="true"
+                title="Treinos reais · Luthiano Vasconcelos"
+              ></workout-heatmap>
+            </div>
+
+            <!-- Telemetria acumulada de todo o histórico (calculada ao vivo do Gist) -->
+            <div class="wh-career-strip" aria-label="Totais acumulados de todo o histórico do Gist">
+              <div class="wh-career-kpi">
+                <span>Histórico no Gist</span>
+                <strong id="wh-kpi-range">—</strong>
+                <small id="wh-kpi-days">Calculando dias ativos...</small>
+              </div>
+              <div class="wh-career-kpi">
+                <span>Sessões acumuladas</span>
+                <strong id="wh-kpi-workouts">—</strong>
+                <small>Sincronizadas via fit2cal</small>
+              </div>
+              <div class="wh-career-kpi">
+                <span>Tempo total em movimento</span>
+                <strong id="wh-kpi-hours">—</strong>
+                <small>Outdoor + indoor</small>
+              </div>
+              <div class="wh-career-kpi">
+                <span>Distância acumulada</span>
+                <strong id="wh-kpi-km">—</strong>
+                <small>Corrida, ciclismo e caminhada</small>
+              </div>
+            </div>
+
+            <!-- Distribuição proporcional das modalidades (calculada ao vivo) -->
+            <div class="wh-mix-wrap">
+              <div class="wh-mix-head">
+                <span>Distribuição real por modalidade (todo o histórico)</span>
+                <span>100% calculado no navegador</span>
+              </div>
+              <div id="wh-modality-bar" class="wh-mix-bar" aria-hidden="true"></div>
+              <div id="wh-modality-legend" class="wh-mix-legend"></div>
+            </div>
+
+            <!-- Gavetas interativas: Snippet pronto + Prova real de privacidade -->
+            <div class="wh-drawers-grid">
+              <details class="wh-drawer">
+                <summary>Copiar código HTML com esta configuração</summary>
+                <pre class="wh-code-pre"><code id="wh-live-snippet"></code></pre>
+                <div class="wh-copy-row">
+                  <button id="wh-copy-snippet-btn" type="button" class="btn btn-teal">
+                    Copiar snippet
+                  </button>
+                  <span id="wh-copy-feedback" class="wh-copy-feedback" aria-live="polite"></span>
+                </div>
+              </details>
+
+              <details class="wh-drawer">
+                <summary>Auditar privacidade: último registro real do workouts.json</summary>
+                <pre class="wh-code-pre"><code id="wh-privacy-sample-json">Carregando amostra real...</code></pre>
+              </details>
+            </div>
+
+            <div class="pg-convert-bar">
+              <div class="pg-convert-copy">
+                <strong>Quer o seu próprio mapa de treinos?</strong> Use o gerador interativo com seu
+                <code>activities.csv</code> (100% local) ou conecte o <code>fit2cal</code> para atualização
+                automática diária.
+              </div>
+              <div class="pg-convert-actions">
+                <a class="btn btn-teal" href="https://luthiano.com/workout-heatmap/">
+                  Abrir configurador completo
+                </a>
+                <a
+                  class="btn btn-ghost-light"
+                  href="https://github.com/luthiano/workout-heatmap"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Ver repositório no GitHub
+                </a>
+              </div>
+            </div>
+          </section>
 
           <div class="notice-box" style="margin-top: 24px">
             <p style="margin: 0">
@@ -1040,9 +1616,10 @@
               International, Inc. Garmin® e ANT+® são marcas registradas da Garmin Ltd. ou de suas
               subsidiárias; Amazfit® e Zepp® são marcas registradas da Zepp Health Corporation; COROS® é
               marca registrada da COROS Wearables, Inc.; Polar® é marca registrada da Polar Electro Oy;
-              Suunto® é marca registrada da Suunto Oy; Google Drive™ e Google Workspace™ são marcas
-              comerciais da Google LLC. Todas as marcas pertencem aos seus respectivos titulares e são
-              citadas de forma estritamente descritiva, sem afiliação ou endosso.
+              Suunto® é marca registrada da Suunto Oy; Strava® é marca registrada da Strava, Inc.; GitHub®
+              é marca registrada da GitHub, Inc.; Google Drive™, Google Calendar™, Google Apps Script™ e
+              Google Workspace™ são marcas comerciais da Google LLC. Todas as marcas pertencem aos seus
+              respectivos titulares e são citadas de forma estritamente descritiva, sem afiliação ou endosso.
             </p>
           </div>
         </div>
@@ -1055,6 +1632,14 @@
         <div class="footer-links">
           <a href="/sobre/">Sobre</a>
           <a href="https://luthiano.com/free-fit-viewer/">Free FIT Viewer</a>
+          <a
+            href="https://github.com/luthiano/fit2cal"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            fit2cal
+          </a>
+          <a href="https://luthiano.com/workout-heatmap/">workout-heatmap</a>
           <a
             href="https://github.com/luthiano/tre-ce-legislacao-compilada-linker"
             target="_blank"
@@ -1082,8 +1667,10 @@
       });
     </script>
 
+    <script type="module" src="https://luthiano.com/workout-heatmap/workout-heatmap.js"></script>
     <script src="js/coruja-interativa.js" defer></script>
     <script src="js/onca-interativa.js" defer></script>
     <script src="js/playground-tre-ce.js" defer></script>
+    <script src="js/esporte-interativo.js" defer></script>
   </body>
 </html>
