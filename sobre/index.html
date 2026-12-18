@@ -238,11 +238,13 @@
               </p>
             </article>
 
-            <article class="pillar-card">
+            <article id="privacidade" class="pillar-card">
               <span class="pillar-tag">02 · Privacidade</span>
-              <h3>Processamento local por padrão</h3>
+              <h3>Processamento local e análise opcional</h3>
               <p>
-                Preferência por arquiteturas <em>client-side</em> sem backend, sem <em>cookies</em> de rastreamento e sem coleta de dados pessoais, alinhadas às normas de proteção de dados pessoais.
+                As ferramentas e extensões operam de forma <em>client-side</em>, sem backend e sem coleta de arquivos ou dados pessoais. Nas páginas web de <code>luthiano.com</code>, o Google Analytics 4 (sem recursos de publicidade ou personalização de anúncios) só é ativado se você aceitar no aviso de cookies, conforme LGPD e GDPR.
+                <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Como o Google usa os dados</a> ·
+                <a href="#cookies" data-analytics-prefs>Gerenciar preferências</a>.
               </p>
             </article>
 
@@ -342,6 +344,7 @@
           >
             Legislação Compilada do TRE-CE
           </a>
+          <a href="#cookies" data-analytics-prefs>Preferências de cookies</a>
         </div>
       </div>
     </footer>
@@ -361,5 +364,6 @@
         }
       });
     </script>
+    <script src="../js/analytics-consent.js" defer data-site="main" data-privacy-url="#privacidade"></script>
   </body>
 </html>

@@ -10,6 +10,7 @@ Vitrine pessoal de projetos open-source e utilitários baseados em dados públic
 - `js/onca-interativa.js`: versão interativa em SVG da logomarca da onça-pintada do **Free FIT Viewer** (olhos acompanhando o cursor, piscadas orgânicas e modo cochilo após 7 segundos de inatividade, com suporte a `prefers-reduced-motion`).
 - `js/playground-tre-ce.js`: simulador interativo 100% client-side da extensão **Legislação Compilada do TRE-CE**, com consulta ao vivo à API pública do TRE-CE e fallback offline.
 - `js/esporte-interativo.js`: pipeline interativo do ecossistema esportivo, simulador de evento do **fit2cal** e controles ao vivo + telemetria acumulada + auditoria do contrato de privacidade para o `<workout-heatmap>`.
+- `js/analytics-consent.js`: controle estritamente *opt-in* (Consent Mode v2) do Google Analytics 4 sem recursos de publicidade, com banner discreto, revogação de cookies e eventos anônimos de conversão.
 - `assets/favicon.svg`: marca vetorial da vitrine.
 - `assets/coruja-legislacao-tre-ce.svg`: ícone da extensão **Legislação Compilada do TRE-CE**.
 - `assets/free-fit-viewer-icon.png`: ícone do aplicativo **Free FIT Viewer**.
